@@ -1,1 +1,9 @@
+# Ignore a single specific file
 .env
+
+# Ignore a specific folder and all its contents
+node_modules/
+/build/
+
+# Ignore all files ending with a specific extension (e.g., logs)
+*.log
